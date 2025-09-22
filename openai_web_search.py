@@ -7,6 +7,10 @@ load_dotenv()
 
 client = OpenAI()
 
+print("🔍 Searching for climate and environmental news from Asia...")
+print("⏳ This may take a little while, please wait...")
+print()
+
 response = client.responses.create(
     model="gpt-5-nano",
     tools=[{"type": "web_search"}],
