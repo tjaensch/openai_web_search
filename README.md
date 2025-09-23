@@ -3,7 +3,7 @@
 This script uses OpenAI's API to search for news articles about climate and environmental topics from English-language newspapers across Asia.
 
 
-![Screenshot](../screenshot.png)
+![Screenshot](screenshot.png)
 
 ## Prerequisites
 
